@@ -8,7 +8,9 @@
 ![Renderer](https://img.shields.io/badge/Renderer-Cycles-blue)
 ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey)
 
-![Preview](xyz.png)
+![Preview](Frames/frame_0260.png)
+
+**[Watch the full animation](Animation.mp4)**
 
 </div>
 
@@ -26,6 +28,16 @@ A black BMW drives through evening city traffic, surrounded by concrete flyovers
 - **Lighting:** working headlights and tail lights
 - **Materials:** weathered PBR concrete on the flyovers
 - **Compositing:** bloom glow
+
+## Gallery
+
+| Frame 1 | Frame 130 |
+|:---:|:---:|
+| ![Frame 1](Frames/frame_0001.png) | ![Frame 130](Frames/frame_0130.png) |
+| **Frame 390** | **Frame 520** |
+| ![Frame 390](Frames/frame_0390.png) | ![Frame 520](Frames/frame_0520.png) |
+
+All 520 rendered frames are in the [`Frames`](Frames) folder.
 
 ## Render Settings
 
@@ -47,20 +59,21 @@ The first render ran out of GPU memory. It was fixed by:
 2. Reducing the HDRI from 8K to 4K
 3. Disabling Persistent Data and an unused distant car
 
-## Gallery
+## Project Structure
 
-| Shot 1 | Shot 2 |
+| Path | Contents |
 |---|---|
-| ![Shot 1](frame_0001.png) | ![Shot 2](xyz.png) |
+| `Project/` | Blender project files |
+| `HDRI/` | Sky lighting |
+| `Frames/` | Rendered PNG sequence |
+| `Animation.mp4` | Final video |
 
-
-
-The `.blend` file and third-party assets are not included.
+Large files may be stored with Git LFS. Run `git lfs pull` after cloning.
 
 ## Credits
 
 - **HDRI and concrete material:** [BlenderKit](https://www.blenderkit.com)
-- **Car models:** _add each model's source and author here_
+- **Car models:** third-party assets, owned by their respective authors
 - **Assistance:** scene setup was done with help from Claude (AI assistant) through Blender MCP
 
 ## License
